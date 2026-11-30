@@ -134,30 +134,31 @@ Nintendo Switch の ARM Cortex-A57 マルチコアCPUとGPUを最大限に活用
 - 一時的に設定を変更して試したあと、**`Save Settings` を押さずにアプリを終了した場合**は、次回起動時に前回保存した設定（一度も保存していない場合はデフォルト設定）で起動します。
 - **`Reset Settings (設定を初期化)`** で `A` ボタンを押すと、`player_settings.cfg` が削除され、すべての設定が初期値（デフォルト）に戻ります。
 
-### 設定項目一覧 (全23項目)
+### 設定項目一覧 (全24項目)
 1. **表示言語 (`Language`)**: `EN (English)` / `JP (日本語)`
 2. **起動時フォルダ (`Startup Folder`)**: `Auto Detect (自動検出)` / プリセット切替 / `A` ボタンで現在開いているフォルダを起動時のデフォルト階層に指定
 3. **Dual 同期再生 (`Dual Sync Playback`)**: `ON (Standard Ver 1.0)` / `OFF`
 4. **Rスティック音量操作 (`Right Stick Volume`)**: `OFF (初期値)` / `ON`
 5. **ノーツ音量表現 (`Note Volume Visual`)**: `OFF (変化なし)` / `Brightness (明るさ変化)` / `Opacity (透明度変化)`
 6. **音量変化の度合い (`Note Volume Effect Depth`)**: `LOW (弱)` / `MEDIUM (中)` / `HIGH (強)`
-7. **ピアノロール鍵盤数 (`Piano Roll Octaves`)**: `4 Octaves (48 Keys)` / `6 Octaves (72 Keys)` / `Full ~8 Octaves (88 Keys)`
-8. **リージョンタイミング (`Region Timing`)**: `AUTO` / `NTSC (60Hz)` / `PAL (50Hz)`
-9. **マスター音量 (`Master Volume`)**: `0% 〜 150%` (初期値 `80%`)
-10. **Part [1] メイン音量 (`Part [1] Main Gain`)**: `0% 〜 150%` (初期値 `100%`)
-11. **Part [2] サブ音量 (`Part [2] Sub Gain`)**: `0% 〜 150%` (初期値 `100%`)
-12. **曲終了時に次へ自動再生 (`Auto-Next Track`)**: `OFF` / `ON`
-13. **ループ再生時間 (`Loop Timeout`)**: `Infinite (0s / 無制限)` / `60s` / `120s` / `180s` / `240s` / `300s`
-14. **ビジュアライザー表示 (`Visualizer Mode`)**: `SPECTRUM` / `PIANO ROLL` / `COMBO`
-15. **スペクトラム本数 (`Spectrum Bars`)**: `24` / `36` / `48` / `64` / `96`
-16. **スペクトラム減衰速度 (`Spectrum Falloff`)**: `SLOW` / `NORMAL` / `FAST`
-17. **ピアノロール速度 (`Piano Roll Speed`)**: `SLOW` / `NORMAL` / `FAST` / `VERY FAST`
-18. **ピアノロール配色テーマ (`Piano Roll Color Theme`)**: `DEFAULT` / `NEON` / `RETRO` / `CYBER` / `PASTEL`
-19. **オーディオスペクトラム配色 (`Audio Spectrum Color`)**: `Rainbow` / `Cyan / Ice Blue` / `Neon Pink / Purple` / `Emerald / Lime` / `Sunset / Gold` / `Pure White / Silver`
-20. **UIカラーテーマ (`UI Color Style`)**: `Cyber Dark` / `Midnight Blue` / `Retro Famicom` / `Synthwave Purple` / `Emerald Matrix` / `Graphite Mono`
-21. **デバッグ情報表示 (`System Debug Overlay`)**: `OFF` / `ON` (`R3` 押し込みでも切替可)
-22. **設定を保存 (`Save Settings`)**: `A` ボタンで `player_settings.cfg` に保存
-23. **設定を初期化 (`Reset Settings`)**: `A` ボタンで初期値にリセット＆設定ファイル削除
+7. **音量感度レンジ (`Note Volume Range`)**: `0 - 15 (標準)` / `0 - 13 (13以上で最大)` / `0 - 10 (10以上で最大)`
+8. **ピアノロール鍵盤数 (`Piano Roll Octaves`)**: `4 Octaves (48 Keys)` / `6 Octaves (72 Keys)` / `Full ~8 Octaves (88 Keys)`
+9. **リージョンタイミング (`Region Timing`)**: `AUTO` / `NTSC (60Hz)` / `PAL (50Hz)`
+10. **マスター音量 (`Master Volume`)**: `0% 〜 150%` (初期値 `80%`)
+11. **Part [1] メイン音量 (`Part [1] Main Gain`)**: `0% 〜 150%` (初期値 `100%`)
+12. **Part [2] サブ音量 (`Part [2] Sub Gain`)**: `0% 〜 150%` (初期値 `100%`)
+13. **曲終了時に次へ自動再生 (`Auto-Next Track`)**: `OFF` / `ON`
+14. **ループ再生時間 (`Loop Timeout`)**: `Infinite (0s / 無制限)` / `60s` / `120s` / `180s` / `240s` / `300s`
+15. **ビジュアライザー表示 (`Visualizer Mode`)**: `SPECTRUM` / `PIANO ROLL` / `COMBO`
+16. **スペクトラム本数 (`Spectrum Bars`)**: `24` / `36` / `48` / `64` / `96`
+17. **スペクトラム減衰速度 (`Spectrum Falloff`)**: `SLOW` / `NORMAL` / `FAST`
+18. **ピアノロール速度 (`Piano Roll Speed`)**: `SLOW` / `NORMAL` / `FAST` / `VERY FAST`
+19. **ピアノロール配色テーマ (`Piano Roll Color Theme`)**: `DEFAULT` / `NEON` / `RETRO` / `CYBER` / `PASTEL`
+20. **オーディオスペクトラム配色 (`Audio Spectrum Color`)**: `Rainbow` / `Cyan / Ice Blue` / `Neon Pink / Purple` / `Emerald / Lime` / `Sunset / Gold` / `Pure White / Silver`
+21. **UIカラーテーマ (`UI Color Style`)**: `Cyber Dark` / `Midnight Blue` / `Retro Famicom` / `Synthwave Purple` / `Emerald Matrix` / `Graphite Mono`
+22. **デバッグ情報表示 (`System Debug Overlay`)**: `OFF` / `ON` (`R3` 押し込みでも切替可)
+23. **設定を保存 (`Save Settings`)**: `A` ボタンで `player_settings.cfg` に保存
+24. **設定を初期化 (`Reset Settings`)**: `A` ボタンで初期値にリセット＆設定ファイル削除
 
 ---
 
@@ -216,5 +217,3 @@ make -j8
   - **[libmpg123](https://www.mpg123.de/)**: Michael Hipp, Thomas Orgis & contributors — 高速 MP3 デコードライブラリ
   - **[libnx](https://github.com/switchbrew/libnx)**: SwitchBrew Team — Nintendo Switch Homebrew 開発ライブラリ
   - **[SDL2 / SDL2_ttf](https://www.libsdl.org/)**: Sam Lantinga & contributors — GPUバッチレンダリングおよびUTF-8日本語フォント描画
-#   D u a l T u n e _ N X  
- 
