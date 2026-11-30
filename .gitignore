@@ -1,0 +1,16 @@
+﻿build/
+DualTune_NX/
+old_ver/
+*.nro
+*.elf
+*.nacp
+*.map
+*.nsp
+*.nsf
+*.nsfe
+*.vgm
+*.vgz
+*.mp3
+player_settings.cfg
+autoload.cfg
+perf_log.txt
